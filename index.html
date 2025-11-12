@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Simon Says Game</title>
+  <!-- Linking CSS file -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>🎵 Simon Says Game 🎵</h1>
+
+    <!-- Game Board -->
+    <div class="game-board">
+      <div class="pad red" id="red"></div>
+      <div class="pad green" id="green"></div>
+      <div class="pad blue" id="blue"></div>
+      <div class="pad yellow" id="yellow"></div>
+    </div>
+
+    <!-- Controls -->
+    <div class="controls">
+      <button id="start">Start</button>
+      <button id="reset">Reset</button>
+      <h2>Level: <span id="level">0</span></h2>
+      <h3>Best: <span id="best">0</span></h3>
+    </div>
+  </div>
+
+  <!-- Win Modal -->
+  <div class="modal" id="modal">
+    <div class="modal-content">
+      <img src="https://media.giphy.com/media/111ebonMs90YLu/giphy.gif" alt="Win Gif">
+      <h2>Yay! You Won 🎉</h2>
+      <p>You reached level <span id="finalLevel"></span>!</p>
+      <button id="playAgain">Play Again</button>
+    </div>
+  </div>
+
+  <!-- Linking JS -->
+  <script src="script.js"></script>
+</body>
+</html>
